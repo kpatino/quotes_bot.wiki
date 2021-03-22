@@ -1,6 +1,6 @@
 # Jamal Bot uses a SQLite database with 3 tables, people, quotes, and scoreboard. 
 
-![jamal bot database schema](https://raw.githubusercontent.com/kpatino/jamal_bot/master/wiki/database%20schema.png)
+![jamal bot database schema](https://raw.githubusercontent.com/kpatino/jamal_bot/master/docs/images/database%20schema.png)
 
 ## people table
 Uses the column name to store people who should have quotes
